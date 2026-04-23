@@ -1,0 +1,351 @@
+/* Student Panel Premium Theme */
+
+/* Override existing styles with premium theme */
+body {
+    background: var(--gradient-primary) !important;
+    background-attachment: fixed !important;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: var(--stripe-diagonal);
+    opacity: 0.1;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Enhanced Header for Student Panel */
+header {
+    background: linear-gradient(135deg, var(--chocolate-dark) 0%, var(--chocolate) 50%, var(--chocolate-light) 100%) !important;
+    border-bottom: 3px solid var(--dark-red) !important;
+    box-shadow: 0 10px 30px var(--shadow-dark) !important;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 3px;
+    background: var(--gradient-stripe);
+    animation: stripe-slide 3s linear infinite;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--gradient-secondary);
+}
+
+.logo img {
+    border: 3px solid var(--gold-accent) !important;
+    border-radius: 50% !important;
+    box-shadow: 0 5px 15px var(--shadow-dark) !important;
+    background: var(--creamy-yellow) !important;
+    padding: 5px !important;
+}
+
+.logo h2 {
+    background: var(--gradient-secondary) !important;
+    -webkit-background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+    background-clip: text !important;
+    font-weight: 700 !important;
+    text-shadow: none !important;
+}
+
+/* Enhanced Navigation */
+.navbar {
+    background: transparent !important;
+}
+
+.navbar a {
+    color: var(--creamy-yellow) !important;
+    font-weight: 600 !important;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5) !important;
+    position: relative;
+    transition: all 0.3s ease !important;
+}
+
+.navbar a::before {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--gradient-stripe);
+    transition: width 0.3s ease;
+}
+
+.navbar a:hover {
+    color: var(--gold-accent) !important;
+    transform: translateY(-2px) !important;
+}
+
+.navbar a:hover::before {
+    width: 100% !important;
+}
+
+.navbar a.active {
+    color: var(--gold-accent) !important;
+}
+
+.navbar a.active::before {
+    width: 100% !important;
+}
+
+/* Enhanced Container */
+.container {
+    background: rgba(255, 248, 220, 0.1) !important;
+    border-radius: 15px !important;
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid rgba(255, 215, 0, 0.2) !important;
+    margin: 20px auto !important;
+    padding: 20px !important;
+}
+
+/* Enhanced Cards and Sections */
+.dash-info, .exam-container, .timetable-container {
+    background: var(--creamy-yellow) !important;
+    border: 3px solid var(--chocolate) !important;
+    border-radius: 15px !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.dash-info::before, .exam-container::before, .timetable-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--gradient-stripe);
+}
+
+.dash-info:hover, .exam-container:hover, .timetable-container:hover {
+    transform: translateY(-5px) scale(1.02) !important;
+    box-shadow: 0 20px 40px var(--shadow-dark) !important;
+    border-color: var(--dark-red) !important;
+}
+
+/* Enhanced Tables */
+table {
+    background: var(--creamy-yellow) !important;
+    border: 2px solid var(--chocolate) !important;
+    border-radius: 10px !important;
+    overflow: hidden !important;
+}
+
+table thead th {
+    background: var(--gradient-primary) !important;
+    color: var(--creamy-yellow) !important;
+    border: none !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+}
+
+table tbody tr {
+    background: var(--creamy-yellow-light) !important;
+    transition: all 0.3s ease !important;
+}
+
+table tbody tr:hover {
+    background: var(--creamy-yellow) !important;
+    transform: scale(1.01) !important;
+}
+
+table tbody td {
+    border-color: var(--chocolate-light) !important;
+    color: var(--chocolate-dark) !important;
+    font-weight: 500 !important;
+}
+
+/* Enhanced Buttons */
+button, .btn {
+    background: var(--gradient-primary) !important;
+    color: var(--creamy-yellow) !important;
+    border: 2px solid var(--gold-accent) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    position: relative !important;
+    overflow: hidden !important;
+    border-radius: 50px !important;
+}
+
+button::before, .btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-secondary);
+    transition: left 0.3s ease;
+    z-index: -1;
+}
+
+button:hover::before, .btn:hover::before {
+    left: 0 !important;
+}
+
+button:hover, .btn:hover {
+    color: var(--dark-red) !important;
+    transform: translateY(-3px) scale(1.05) !important;
+    box-shadow: 0 15px 35px var(--shadow-dark) !important;
+}
+
+/* Enhanced Forms */
+input[type="text"], input[type="password"], input[type="email"], input[type="number"], select, textarea {
+    background: var(--creamy-yellow) !important;
+    border: 2px solid var(--chocolate) !important;
+    color: var(--chocolate-dark) !important;
+    font-weight: 500 !important;
+    border-radius: 10px !important;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--dark-red) !important;
+    background: var(--creamy-yellow-light) !important;
+    box-shadow: 0 0 0 0.2rem rgba(139, 0, 0, 0.25) !important;
+    outline: none !important;
+}
+
+/* Enhanced Labels */
+label, .form-label {
+    color: var(--chocolate-dark) !important;
+    font-weight: 700 !important;
+}
+
+/* Enhanced Links */
+a {
+    color: var(--dark-red) !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+a:hover {
+    color: var(--dark-red-light) !important;
+    transform: translateX(5px) !important;
+}
+
+/* Enhanced Headings */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--chocolate-dark) !important;
+    font-weight: 700 !important;
+}
+
+/* Enhanced Text */
+p, span, div {
+    color: var(--chocolate-dark) !important;
+}
+
+/* Material Icons Enhancement */
+.material-icons-sharp {
+    color: var(--gold-accent) !important;
+}
+
+/* Bootstrap Override */
+.navbar-light .navbar-nav .nav-link {
+    color: var(--creamy-yellow) !important;
+}
+
+.navbar-light .navbar-nav .nav-link:hover {
+    color: var(--gold-accent) !important;
+}
+
+.navbar-light .navbar-brand {
+    color: var(--creamy-yellow) !important;
+    font-weight: 700 !important;
+}
+
+.navbar-light .navbar-brand:hover {
+    color: var(--gold-accent) !important;
+}
+
+/* Alert Enhancement */
+.alert {
+    background: var(--creamy-yellow) !important;
+    border: 2px solid var(--chocolate) !important;
+    color: var(--chocolate-dark) !important;
+    font-weight: 500 !important;
+}
+
+/* Modal Enhancement */
+.modal-content {
+    background: var(--creamy-yellow) !important;
+    border: 3px solid var(--chocolate) !important;
+}
+
+.modal-header {
+    background: var(--gradient-primary) !important;
+    color: var(--creamy-yellow) !important;
+    border-bottom: 2px solid var(--gold-accent) !important;
+}
+
+/* Progress Bar Enhancement */
+.progress {
+    background: var(--chocolate-light) !important;
+    border: 1px solid var(--chocolate) !important;
+}
+
+.progress-bar {
+    background: var(--gradient-primary) !important;
+    border: 1px solid var(--gold-accent) !important;
+}
+
+/* Badge Enhancement */
+.badge {
+    background: var(--gradient-primary) !important;
+    color: var(--creamy-yellow) !important;
+    padding: 5px 15px !important;
+    border-radius: 20px !important;
+    border: 1px solid var(--gold-accent) !important;
+    font-weight: 600 !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px !important;
+        padding: 15px !important;
+    }
+    
+    .dash-info, .exam-container, .timetable-container {
+        margin: 10px 0 !important;
+    }
+    
+    table {
+        font-size: 0.9rem !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 5px !important;
+        padding: 10px !important;
+    }
+    
+    .logo h2 {
+        font-size: 1.2rem !important;
+    }
+    
+    .navbar a h3 {
+        font-size: 0.9rem !important;
+    }
+}
