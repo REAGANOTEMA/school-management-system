@@ -1,8 +1,8 @@
 /* Premium Theme CSS - Original School Colors Restored */
 
-/* Original School Color Palette */
+/* Perfect School Color Palette with Nurse Colors */
 :root {
-    /* School Colors */
+    /* Original School Colors */
     --dark-red: #8B0000;
     --dark-red-light: #CD5C5C;
     --dark-red-dark: #660000;
@@ -15,6 +15,14 @@
     --chocolate-light: #5D4E37;
     --chocolate-dark: #2C1810;
     
+    /* New Colors - Blue and Nurse Green */
+    --professional-blue: #1e3a8a;
+    --nurse-green: #2E8B57;
+    --nurse-green-light: #4CAF50;
+    --nurse-green-dark: #1B5E20;
+    --medical-blue: #0066CC;
+    --sky-blue: #87CEEB;
+    
     /* Neutral Colors */
     --white: #ffffff;
     --black: #000000;
@@ -22,10 +30,13 @@
     --gray-medium: #757575;
     --gray-dark: #424242;
     
-    /* School Gradients */
+    /* Perfect Gradients */
     --gradient-primary: linear-gradient(135deg, var(--dark-red) 0%, var(--chocolate) 50%, var(--dark-red-dark) 100%);
     --gradient-secondary: linear-gradient(135deg, var(--yellow-accent) 0%, var(--creamy-yellow) 50%, var(--yellow-light) 100%);
+    --gradient-blue: linear-gradient(135deg, var(--professional-blue) 0%, var(--medical-blue) 50%, var(--sky-blue) 100%);
+    --gradient-nurse: linear-gradient(135deg, var(--nurse-green-dark) 0%, var(--nurse-green) 50%, var(--nurse-green-light) 100%);
     --gradient-stripe: linear-gradient(90deg, var(--dark-red) 0%, var(--yellow-accent) 25%, var(--chocolate) 50%, var(--yellow-accent) 75%, var(--dark-red) 100%);
+    --gradient-nurse-stripe: linear-gradient(90deg, var(--nurse-green) 0%, var(--medical-blue) 25%, var(--professional-blue) 50%, var(--sky-blue) 75%, var(--nurse-green) 100%);
     
     /* Clean Shadows (No Blur) */
     --shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
@@ -37,6 +48,10 @@
     --transition-smooth: all 0.3s ease;
     --transition-fast: all 0.2s ease;
     --transition-slow: all 0.4s ease;
+    --transition-movie: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+    /* Unique Institution Font */
+    --institution-font: 'Georgia', 'Times New Roman', serif;
 }
 
 /* School Stripe Patterns */
@@ -113,7 +128,7 @@ body::before {
     z-index: -1;
 }
 
-/* Perfect Header Navigation */
+/* Perfect Movie-Style Header Navigation */
 header {
     background: var(--gradient-primary);
     border-bottom: 3px solid var(--yellow-accent);
@@ -130,8 +145,8 @@ header::before {
     left: -100%;
     width: 100%;
     height: 5px;
-    background: var(--stripe-pattern);
-    animation: stripe-slide 3s linear infinite;
+    background: var(--gradient-nurse-stripe);
+    animation: movie-slide 4s linear infinite;
 }
 
 header.scrolled {
@@ -182,6 +197,9 @@ header.scrolled {
     margin: 0;
     line-height: 1;
     color: var(--yellow-accent);
+    font-family: var(--institution-font);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: movie-title 2s ease-in-out infinite alternate;
 }
 
 .school-name span {
@@ -189,12 +207,43 @@ header.scrolled {
     color: var(--creamy-yellow);
     margin-top: 2px;
     font-weight: 500;
+    font-family: var(--institution-font);
 }
 
-/* Perfect Animations */
+/* Perfect Movie-Style Animations */
 @keyframes stripe-slide {
     0% { left: -100%; }
     100% { left: 100%; }
+}
+
+@keyframes movie-slide {
+    0% { 
+        transform: translateX(-100%) scale(1); 
+        opacity: 0.8;
+    }
+    50% { 
+        transform: translateX(0%) scale(1.1); 
+        opacity: 1;
+    }
+    100% { 
+        transform: translateX(100%) scale(1); 
+        opacity: 0.8;
+    }
+}
+
+@keyframes movie-title {
+    0% { 
+        transform: translateY(0px) scale(1); 
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+    50% { 
+        transform: translateY(-3px) scale(1.05); 
+        text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.5);
+    }
+    100% { 
+        transform: translateY(0px) scale(1); 
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
 }
 
 @keyframes fadeInUp {
@@ -364,9 +413,13 @@ p {
 .text-primary { color: var(--dark-red); }
 .text-accent { color: var(--yellow-accent); }
 .text-neutral { color: var(--chocolate); }
+.text-blue { color: var(--professional-blue); }
+.text-nurse { color: var(--nurse-green); }
 
 .bg-primary { background: var(--gradient-primary); }
 .bg-accent { background: var(--gradient-secondary); }
+.bg-blue { background: var(--gradient-blue); }
+.bg-nurse { background: var(--gradient-nurse); }
 .bg-white { background: var(--white); }
 
 .shadow-light { box-shadow: var(--shadow-light); }
@@ -375,6 +428,210 @@ p {
 
 .transition-smooth { transition: var(--transition-smooth); }
 .transition-fast { transition: var(--transition-fast); }
+.transition-movie { transition: var(--transition-movie); }
+
+/* Perfect Footer */
+.premium-footer {
+    background: var(--gradient-primary);
+    color: var(--white);
+    padding: 60px 0 0 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.premium-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: var(--gradient-nurse-stripe);
+    animation: movie-slide 4s linear infinite;
+}
+
+.premium-footer::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--gradient-stripe);
+    animation: stripe-slide 3s linear infinite;
+}
+
+.footer-logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+    border: 3px solid var(--yellow-accent);
+    border-radius: 50%;
+    padding: 8px;
+    background: var(--white);
+    transition: var(--transition-movie);
+}
+
+.footer-logo:hover {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: var(--shadow-heavy);
+    animation: pulse 1s ease-in-out infinite;
+}
+
+.footer-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: var(--yellow-accent);
+    font-family: var(--institution-font);
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: movie-title 2s ease-in-out infinite alternate;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 50px;
+    height: 3px;
+    background: var(--gradient-nurse);
+    border-radius: 2px;
+}
+
+.footer-section {
+    margin-bottom: 30px;
+}
+
+.footer-section h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: var(--nurse-green);
+    font-family: var(--institution-font);
+}
+
+.footer-section p,
+.footer-section ul {
+    color: var(--creamy-yellow);
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 8px;
+    padding-left: 20px;
+    position: relative;
+}
+
+.footer-section ul li::before {
+    content: '▶';
+    position: absolute;
+    left: 0;
+    color: var(--yellow-accent);
+    font-size: 0.8rem;
+}
+
+.footer-section a {
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition-smooth);
+}
+
+.footer-section a:hover {
+    color: var(--nurse-green-light);
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    background: var(--gradient-blue);
+    padding: 20px 0;
+    text-align: center;
+    border-top: 2px solid var(--nurse-green);
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: var(--white);
+    font-size: 0.9rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--gradient-nurse);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    text-decoration: none;
+    transition: var(--transition-movie);
+    font-size: 1.2rem;
+}
+
+.social-icon:hover {
+    transform: scale(1.2) rotate(360deg);
+    box-shadow: var(--shadow-heavy);
+    background: var(--gradient-blue);
+}
+
+.designer-credits {
+    background: var(--gradient-nurse);
+    border: 2px solid var(--yellow-accent);
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 30px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.designer-credits::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-stripe);
+    animation: movie-slide 3s linear infinite;
+}
+
+.designer-credits h4 {
+    color: var(--white);
+    font-weight: 700;
+    margin-bottom: 10px;
+    font-family: var(--institution-font);
+}
+
+.designer-credits p {
+    color: var(--creamy-yellow);
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
+
+.designer-credits a {
+    color: var(--yellow-accent);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition-smooth);
+}
+
+.designer-credits a:hover {
+    color: var(--white);
+    transform: scale(1.05);
+}
 
 .logo {
     position: relative;
