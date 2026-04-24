@@ -49,14 +49,15 @@
 }
 
 .school-logo {
-    height: 50px;
-    width: 50px;
+    height: 120px;
+    width: 120px;
     object-fit: contain;
     transition: all 0.3s ease;
-    border: 3px solid var(--yellow-accent);
+    border: 5px solid var(--yellow-accent);
     border-radius: 50%;
-    padding: 5px;
+    padding: 12px;
     background: var(--white);
+    box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4);
 }
 
 .school-name {
@@ -80,8 +81,9 @@
 }
 
 .logo:hover .school-logo {
-    transform: scale(1.05) rotate(5deg);
-    box-shadow: var(--shadow-medium);
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 15px 45px rgba(255, 215, 0, 0.5);
+    border-color: var(--gold-accent);
 }
 
 /* Main Navigation */
@@ -511,8 +513,8 @@
     }
     
     .school-logo {
-        height: 50px;
-        width: 50px;
+        height: 100px;
+        width: 100px;
     }
     
     .school-name h2 {
@@ -534,8 +536,8 @@
     }
     
     .school-logo {
-        height: 40px;
-        width: 40px;
+        height: 85px;
+        width: 85px;
     }
     
     .school-name h2 {
@@ -1013,8 +1015,8 @@ section {
     
     /* Responsive logos for tablets */
     .school-logo {
-        height: 40px;
-        max-width: 160px;
+        height: 110px;
+        max-width: 110px;
     }
     
     .badge-logo {
@@ -1060,8 +1062,8 @@ section {
     
     /* Responsive logos for mobile phones */
     .school-logo {
-        height: 35px;
-        max-width: 140px;
+        height: 80px;
+        max-width: 80px;
     }
     
     .badge-logo {
@@ -1094,8 +1096,8 @@ section {
 /* Extra small devices (iPhone SE, etc.) */
 @media (max-width: 320px) {
     .school-logo {
-        height: 30px;
-        max-width: 120px;
+        height: 70px;
+        max-width: 70px;
     }
     
     .badge-logo {
@@ -1128,8 +1130,8 @@ section {
 /* Large devices and desktops */
 @media (min-width: 1200px) {
     .school-logo {
-        height: 60px;
-        max-width: 240px;
+        height: 130px;
+        max-width: 130px;
     }
     
     .badge-logo {
@@ -1162,8 +1164,8 @@ section {
 /* Extra large devices */
 @media (min-width: 1400px) {
     .school-logo {
-        height: 70px;
-        max-width: 280px;
+        height: 140px;
+        max-width: 140px;
     }
     
     .hero-logo {

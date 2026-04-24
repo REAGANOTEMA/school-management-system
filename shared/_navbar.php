@@ -2,14 +2,14 @@
   <div class="container">
     <div class="logo">
       <a href="./index.php" class="logo-link">
-        <img src="./images/school-logo.png" alt="Iganga School of Nursing and Midwifery" class="school-logo" />
+        <img src="./images/school-logo.jpeg" alt="Iganga School of Nursing and Midwifery" class="school-logo" />
         <div class="school-name">
-          <h2>I<span class="text-yellow">S</span>NM</h2>
-          <span>Iganga School of Nursing & Midwifery</span>
+          <h2>Iganga School of <span>Nursing</span></h2>
+          <span>& Midwifery</span>
         </div>
       </a>
     </div>
-
+    
     <div class="nav-container">
       <nav class="main-nav">
         <ul class="nav-links">
@@ -38,17 +38,21 @@
               <li><a href="./faculty.php"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>
             </ul>
           </li>
+          <li class="nav-item">
+            <a href="./student_panel/index.php" class="nav-link">
+              <i class="fas fa-graduation-cap"></i>
+              <span>Student Portal</span>
+            </a>
+          </li>
           <li class="nav-item dropdown">
             <a href="#" class="nav-link dropdown-toggle">
-              <i class="fas fa-users"></i>
-              <span>Student Portal</span>
+              <i class="fas fa-user-tie"></i>
+              <span>Staff Portal</span>
               <i class="fas fa-chevron-down"></i>
             </a>
             <ul class="dropdown-menu">
-              <li><a href="./student_panel/index.php"><i class="fas fa-sign-in-alt"></i> Student Login</a></li>
-              <li><a href="./student_panel/timetable.php"><i class="fas fa-calendar"></i> Timetable</a></li>
-              <li><a href="./student_panel/fee-payment.php"><i class="fas fa-credit-card"></i> Fee Payment</a></li>
-              <li><a href="./student_panel/exam.php"><i class="fas fa-file-alt"></i> Exams</a></li>
+              <li><a href="./organogram.php"><i class="fas fa-sitemap"></i> Staff Login</a></li>
+              <li><a href="./bursar_panel/login.php"><i class="fas fa-coins"></i> Bursar Portal</a></li>
             </ul>
           </li>
           <li class="nav-item">
@@ -58,9 +62,9 @@
             </a>
           </li>
           <li class="nav-item">
-            <a href="./bursar_panel/login.php" class="nav-link bursar-link">
-              <i class="fas fa-coins"></i>
-              <span>Bursar</span>
+            <a href="./login.php" class="nav-link">
+              <i class="fas fa-sign-in-alt"></i>
+              <span>General Login</span>
             </a>
           </li>
         </ul>
@@ -99,7 +103,7 @@
     <div class="mobile-nav">
       <div class="mobile-nav-header">
         <div class="mobile-logo">
-          <img src="./images/school-logo.png" alt="School Logo">
+          <img src="./images/school-logo.jpeg" alt="School Logo">
           <h3 class="text-yellow">I<span class="text-yellow">S</span>NM</h3>
         </div>
         <button class="mobile-close">
@@ -121,20 +125,19 @@
             <li><a href="./faculty.php"><i class="fas fa-chalkboard-teacher"></i> Faculty</a></li>
           </ul>
         </li>
+        <li><a href="./student_panel/index.php"><i class="fas fa-graduation-cap"></i> Student Portal</a></li>
         <li class="mobile-dropdown">
           <a href="#" class="mobile-dropdown-toggle">
-            <i class="fas fa-users"></i> Student Portal
+            <i class="fas fa-user-tie"></i> Staff Portal
             <i class="fas fa-chevron-down"></i>
           </a>
           <ul class="mobile-submenu">
-            <li><a href="./student_panel/index.php"><i class="fas fa-sign-in-alt"></i> Student Login</a></li>
-            <li><a href="./student_panel/timetable.php"><i class="fas fa-calendar"></i> Timetable</a></li>
-            <li><a href="./student_panel/fee-payment.php"><i class="fas fa-credit-card"></i> Fee Payment</a></li>
-            <li><a href="./student_panel/exam.php"><i class="fas fa-file-alt"></i> Exams</a></li>
+            <li><a href="./organogram.php"><i class="fas fa-sitemap"></i> Staff Login</a></li>
+            <li><a href="./bursar_panel/login.php"><i class="fas fa-coins"></i> Bursar Portal</a></li>
           </ul>
         </li>
         <li><a href="./contact.php"><i class="fas fa-envelope"></i> Contact</a></li>
-        <li><a href="./bursar_panel/login.php"><i class="fas fa-coins"></i> Bursar Portal</a></li>
+        <li><a href="./login.php"><i class="fas fa-sign-in-alt"></i> General Login</a></li>
       </ul>
       <div class="mobile-auth">
         <a href="./login.php" class="btn btn-outline">Login</a>

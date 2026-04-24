@@ -1,43 +1,48 @@
 /* Premium Theme CSS - Original School Colors Restored */
 
-/* Perfect School Color Palette with Nurse Colors */
+/* Perfect Deep Blue & Golden Theme with Greenish Accents */
 :root {
-    /* Original School Colors */
-    --dark-red: #8B0000;
-    --dark-red-light: #CD5C5C;
-    --dark-red-dark: #660000;
+    /* Deep Blue Theme Colors */
+    --deep-blue: #001a33;
+    --deep-blue-dark: #001122;
+    --deep-blue-light: #002244;
+    --ocean-blue: #003366;
+    --navy-blue: #000d1a;
+    --midnight-blue: #000814;
     
-    --creamy-yellow: #FFF8DC;
-    --yellow-accent: #FFD700;
-    --yellow-light: #FFFACD;
+    /* Perfect Golden Colors */
+    --golden-yellow: #FFD700;
+    --golden-light: #FFEC8B;
+    --golden-dark: #DAA520;
+    --bright-gold: #FFA500;
+    --champagne: #F7E7CE;
     
-    --chocolate: #3B2F2F;
-    --chocolate-light: #5D4E37;
-    --chocolate-dark: #2C1810;
-    
-    /* New Colors - Blue and Nurse Green */
-    --professional-blue: #1e3a8a;
-    --nurse-green: #2E8B57;
-    --nurse-green-light: #4CAF50;
-    --nurse-green-dark: #1B5E20;
-    --medical-blue: #0066CC;
-    --sky-blue: #87CEEB;
+    /* Greenish Medical Accents */
+    --medical-green: #2E8B57;
+    --emerald-green: #50C878;
+    --mint-green: #98FF98;
+    --sage-green: #87A96B;
+    --hospital-green: #00A86B;
     
     /* Neutral Colors */
     --white: #ffffff;
     --black: #000000;
+    --cream: #F5F5DC;
+    --ivory: #FFFFF0;
+    --pearl-white: #F8F8FF;
     --gray-light: #f5f5f5;
     --gray-medium: #757575;
     --gray-dark: #424242;
     
-    /* Perfect Gradients */
-    --gradient-primary: linear-gradient(135deg, var(--dark-red) 0%, var(--chocolate) 50%, var(--dark-red-dark) 100%);
-    --gradient-secondary: linear-gradient(135deg, var(--yellow-accent) 0%, var(--creamy-yellow) 50%, var(--yellow-light) 100%);
-    --gradient-blue: linear-gradient(135deg, var(--professional-blue) 0%, var(--medical-blue) 50%, var(--sky-blue) 100%);
-    --gradient-nurse: linear-gradient(135deg, var(--nurse-green-dark) 0%, var(--nurse-green) 50%, var(--nurse-green-light) 100%);
-    --gradient-stripe: linear-gradient(90deg, var(--dark-red) 0%, var(--yellow-accent) 25%, var(--chocolate) 50%, var(--yellow-accent) 75%, var(--dark-red) 100%);
-    --gradient-nurse-stripe: linear-gradient(90deg, var(--nurse-green) 0%, var(--medical-blue) 25%, var(--professional-blue) 50%, var(--sky-blue) 75%, var(--nurse-green) 100%);
-    
+    /* Perfect HD Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--deep-blue) 0%, var(--ocean-blue) 50%, var(--navy-blue) 100%);
+    --gradient-secondary: linear-gradient(135deg, var(--golden-yellow) 0%, var(--golden-light) 50%, var(--champagne) 100%);
+    --gradient-blue: linear-gradient(135deg, var(--deep-blue) 0%, var(--midnight-blue) 50%, var(--ocean-blue) 100%);
+    --gradient-green: linear-gradient(135deg, var(--medical-green) 0%, var(--emerald-green) 50%, var(--mint-green) 100%);
+    --gradient-golden: linear-gradient(135deg, var(--golden-dark) 0%, var(--golden-yellow) 50%, var(--bright-gold) 100%);
+    --gradient-stripe-blue-yellow: linear-gradient(90deg, var(--deep-blue) 0%, var(--golden-yellow) 25%, var(--deep-blue) 50%, var(--golden-yellow) 75%, var(--deep-blue) 100%);
+    --gradient-stripe-green-yellow: linear-gradient(90deg, var(--medical-green) 0%, var(--golden-yellow) 25%, var(--emerald-green) 50%, var(--golden-yellow) 75%, var(--medical-green) 100%);
+        
     /* Clean Shadows (No Blur) */
     --shadow-light: 0 2px 4px rgba(0, 0, 0, 0.1);
     --shadow-medium: 0 4px 8px rgba(0, 0, 0, 0.15);
@@ -54,66 +59,96 @@
     --institution-font: 'Georgia', 'Times New Roman', serif;
 }
 
-/* School Stripe Patterns */
+/* Simplified Stripe Patterns - Dark Blue & Yellow Only */
 .stripe-pattern {
     background-image: repeating-linear-gradient(
         45deg,
-        var(--dark-red),
-        var(--dark-red) 15px,
-        var(--yellow-accent) 15px,
-        var(--yellow-accent) 30px,
-        var(--chocolate) 30px,
-        var(--chocolate) 45px
+        var(--deep-blue),
+        var(--deep-blue) 15px,
+        var(--golden-yellow) 15px,
+        var(--golden-yellow) 30px
     );
 }
 
 .stripe-diagonal {
     background-image: repeating-linear-gradient(
         -45deg,
-        var(--dark-red),
-        var(--dark-red) 20px,
-        var(--yellow-accent) 20px,
-        var(--yellow-accent) 40px,
-        var(--chocolate) 40px,
-        var(--chocolate) 60px
+        var(--deep-blue),
+        var(--deep-blue) 20px,
+        var(--golden-yellow) 20px,
+        var(--golden-yellow) 40px
     );
 }
 
 .stripe-horizontal {
     background-image: repeating-linear-gradient(
         0deg,
-        var(--dark-red),
-        var(--dark-red) 10px,
-        var(--yellow-accent) 10px,
-        var(--yellow-accent) 20px,
-        var(--chocolate) 20px,
-        var(--chocolate) 30px
+        var(--deep-blue),
+        var(--deep-blue) 10px,
+        var(--golden-yellow) 10px,
+        var(--golden-yellow) 20px
     );
 }
 
 .stripe-vertical {
     background-image: repeating-linear-gradient(
         90deg,
-        var(--dark-red),
-        var(--dark-red) 12px,
-        var(--yellow-accent) 12px,
-        var(--yellow-accent) 24px,
-        var(--chocolate) 24px,
-        var(--chocolate) 36px
+        var(--deep-blue),
+        var(--deep-blue) 12px,
+        var(--golden-yellow) 12px,
+        var(--golden-yellow) 24px
     );
 }
 
+
 /* Perfect Body and Background */
 body {
-    background: linear-gradient(135deg, var(--creamy-yellow) 0%, var(--white) 50%, var(--yellow-light) 100%);
+    background: var(--deep-blue);
+    background-image: var(--stripe-diagonal);
+    background-size: 100px 100px;
     background-attachment: fixed;
     position: relative;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    color: var(--chocolate-dark);
+    color: var(--golden-yellow);
     margin: 0;
     padding: 0;
     overflow-x: hidden;
+}
+
+/* Deep Blue Theme Specific */
+body.deep-blue-theme {
+    background: var(--deep-blue);
+    background-image: var(--stripe-diagonal);
+    background-size: 100px 100px;
+    color: var(--golden-yellow);
+}
+
+body.deep-blue-theme .container {
+    color: var(--golden-yellow);
+}
+
+/* Alternative White Background Option */
+body.white-theme {
+    background: var(--white);
+    color: var(--deep-blue);
+}
+
+body.white-theme .container {
+    color: var(--deep-blue);
+}
+
+body.white-theme .nav-link {
+    color: var(--deep-blue);
+}
+
+body.white-theme header {
+    background: linear-gradient(135deg, var(--deep-blue) 0%, var(--ocean-blue) 100%);
+}
+
+body.white-theme .school-name h2,
+body.white-theme .school-name span {
+    color: var(--golden-yellow);
 }
 
 body::before {
@@ -128,33 +163,92 @@ body::before {
     z-index: -1;
 }
 
-/* Perfect Movie-Style Header Navigation */
+/* Exact Dark Blue Header with Yellow Stripes - Matching User's Code */
 header {
-    background: var(--gradient-primary);
-    border-bottom: 3px solid var(--yellow-accent);
-    box-shadow: var(--shadow-medium);
+    background: #0a1628;
+    background-image: repeating-linear-gradient(
+        90deg,
+        #0a1628,
+        #0a1628 20px,
+        #FFD700 20px,
+        #FFD700 25px,
+        #1e3a5f 25px,
+        #1e3a5f 45px,
+        #FFD700 45px,
+        #FFD700 50px
+    );
+    background-size: 50px 100%;
+    border-bottom: 3px solid #FFD700;
+    box-shadow: 
+        0 8px 32px rgba(10, 22, 40, 0.15),
+        0 2px 8px rgba(10, 22, 40, 0.1),
+        inset 0 1px 0 rgba(255, 215, 0, 0.2);
     position: relative;
     overflow: hidden;
-    transition: var(--transition-smooth);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(20px);
 }
 
 header::before {
     content: '';
     position: absolute;
     top: 0;
-    left: -100%;
+    left: 0;
     width: 100%;
-    height: 5px;
-    background: var(--gradient-nurse-stripe);
-    animation: movie-slide 4s linear infinite;
+    height: 3px;
+    background: linear-gradient(90deg, #1e40af 0%, #2563eb 50%, #06b6d4 100%);
+    animation: navbarShine 4s ease-in-out infinite;
+}
+
+header::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 50%, rgba(6, 182, 212, 0.05) 0%, transparent 50%);
+    opacity: 0.6;
+    pointer-events: none;
 }
 
 header.scrolled {
-    background: linear-gradient(135deg, rgba(139, 0, 0, 0.98) 0%, rgba(59, 47, 47, 0.98) 50%, rgba(102, 0, 0, 0.98) 100%);
-    box-shadow: var(--shadow-heavy);
+    background: rgba(10, 22, 40, 0.95);
+    background-image: repeating-linear-gradient(
+        90deg,
+        #0a1628,
+        #0a1628 20px,
+        #FFD700 20px,
+        #FFD700 25px,
+        #1e3a5f 25px,
+        #1e3a5f 45px,
+        #FFD700 45px,
+        #FFD700 50px
+    );
+    background-size: 50px 100%;
+    box-shadow: 
+        0 20px 60px rgba(10, 22, 40, 0.15),
+        0 8px 24px rgba(10, 22, 40, 0.1),
+        inset 0 1px 0 rgba(255, 215, 0, 0.3);
 }
 
-/* Perfect Logo and Typography */
+@keyframes navbarShine {
+    0%, 100% {
+        transform: translateX(-100%);
+    }
+    50% {
+        transform: translateX(100%);
+    }
+}
+
+@keyframes headerShine {
+    0% { left: -100%; }
+    100% { left: 100%; }
+}
+
+/* Simplified Logo and Typography */
 .logo {
     display: flex;
     align-items: center;
@@ -165,24 +259,24 @@ header.scrolled {
     display: flex;
     align-items: center;
     text-decoration: none;
-    gap: 15px;
+    gap: 12px;
     transition: var(--transition-smooth);
 }
 
 .school-logo {
-    height: 50px;
-    width: 50px;
+    height: 45px;
+    width: 45px;
     object-fit: contain;
-    border: 2px solid var(--yellow-accent);
+    border: 2px solid var(--golden-yellow);
     border-radius: 50%;
-    padding: 5px;
+    padding: 3px;
     background: var(--white);
     transition: var(--transition-smooth);
 }
 
 .school-logo:hover {
-    transform: scale(1.05);
-    box-shadow: var(--shadow-medium);
+    transform: scale(1.08) rotate(5deg);
+    box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4);
 }
 
 .school-name {
@@ -192,22 +286,22 @@ header.scrolled {
 }
 
 .school-name h2 {
-    font-size: 1.8rem;
+    font-size: 1.5rem;
     font-weight: 700;
     margin: 0;
     line-height: 1;
-    color: var(--yellow-accent);
+    color: var(--golden-yellow);
     font-family: var(--institution-font);
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-    animation: movie-title 2s ease-in-out infinite alternate;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
 }
 
 .school-name span {
-    font-size: 0.8rem;
-    color: var(--creamy-yellow);
+    font-size: 0.75rem;
+    color: var(--golden-yellow);
     margin-top: 2px;
     font-weight: 500;
     font-family: var(--institution-font);
+    opacity: 0.9;
 }
 
 /* Perfect Movie-Style Animations */
@@ -260,6 +354,245 @@ header.scrolled {
 @keyframes pulse {
     0%, 100% { transform: scale(1); }
     50% { transform: scale(1.05); }
+}
+
+/* Perfect Navigation Buttons for Dark Blue Header */
+.nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: 2px solid #FFD700;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.95);
+    color: #0a1628;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transform-style: preserve-3d;
+    transform: translateZ(0);
+}
+
+.nav-link::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, #0a1628 0%, #1e3a5f 100%);
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    z-index: -1;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), transparent);
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: -1;
+}
+
+.nav-link:hover {
+    color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    border-color: #0a1628;
+    background: #0a1628;
+}
+
+.nav-link:hover::before {
+    opacity: 1;
+}
+
+.nav-link:hover::after {
+    opacity: 0.3;
+}
+
+.nav-link:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Active state for current page */
+.nav-link.active {
+    background: #0a1628;
+    color: #FFD700;
+    border-color: #FFD700;
+    box-shadow: 0 4px 15px rgba(10, 22, 40, 0.3);
+}
+
+.nav-link.active:hover {
+    background: #1e3a5f;
+    color: #FFD700;
+}
+
+/* Navigation Container and Dropdown Styling */
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex: 1;
+    margin-left: 20px;
+}
+
+.main-nav {
+    flex: 1;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--deep-blue);
+    border: 2px solid var(--golden-yellow);
+    border-radius: 8px;
+    min-width: 200px;
+    box-shadow: 0 8px 25px rgba(0, 26, 51, 0.4);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    margin-top: 5px;
+}
+
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+}
+
+.dropdown-menu li:last-child {
+    border-bottom: none;
+}
+
+.dropdown-menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    color: var(--golden-yellow);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.dropdown-menu a:hover {
+    background: var(--ocean-blue);
+    color: var(--golden-yellow);
+}
+
+/* Search Bar and Auth Buttons */
+.search-bar {
+    display: flex;
+    align-items: center;
+    background: var(--deep-blue);
+    border: 2px solid var(--golden-yellow);
+    border-radius: 25px;
+    padding: 5px;
+    margin-right: 15px;
+}
+
+.search-input {
+    background: transparent;
+    border: none;
+    color: var(--golden-yellow);
+    padding: 8px 12px;
+    font-size: 0.85rem;
+    width: 150px;
+    outline: none;
+}
+
+.search-input::placeholder {
+    color: rgba(255, 215, 0, 0.6);
+}
+
+.search-btn {
+    background: var(--golden-yellow);
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--deep-blue);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.search-btn:hover {
+    background: var(--bright-gold);
+    transform: scale(1.1);
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.auth-buttons .btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid var(--golden-yellow);
+    color: var(--golden-yellow);
+}
+
+.btn-outline:hover {
+    background: var(--golden-yellow);
+    color: var(--deep-blue);
+}
+
+.btn-primary {
+    background: var(--golden-yellow);
+    border: 2px solid var(--golden-yellow);
+    color: var(--deep-blue);
+}
+
+.btn-primary:hover {
+    background: var(--bright-gold);
+    border-color: var(--bright-gold);
 }
 
 /* Perfect Cards */
@@ -639,11 +972,15 @@ p {
 }
 
 .school-logo {
-    border: 3px solid var(--gold-accent);
+    height: 120px;
+    width: 120px;
+    object-fit: contain;
+    transition: var(--transition-smooth);
+    border: 5px solid var(--gold-accent);
     border-radius: 50%;
-    box-shadow: 0 5px 15px var(--shadow-dark) !important;
+    box-shadow: 0 12px 35px rgba(255, 215, 0, 0.4) !important;
     background: var(--creamy-yellow);
-    padding: 5px;
+    padding: 8px;
 }
 
 .nav-container {
@@ -1014,6 +1351,208 @@ footer a:hover {
     background: var(--gradient-secondary);
     color: var(--dark-red);
     transform: translateY(-5px) rotate(360deg);
+}
+
+/* Perfect Carousel Styling */
+.carousel-box {
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 26, 51, 0.2);
+    border: 3px solid var(--golden-yellow);
+    background: var(--deep-blue);
+}
+
+.carousel {
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(0.9);
+}
+
+.carousel-caption {
+    background: linear-gradient(135deg, rgba(0, 26, 51, 0.9) 0%, rgba(0, 34, 68, 0.85) 100%);
+    border: 2px solid var(--golden-yellow);
+    border-radius: 15px;
+    padding: 25px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.carousel-caption h3 {
+    color: var(--golden-yellow);
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    font-family: var(--institution-font);
+}
+
+.carousel-caption p {
+    color: var(--ivory);
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-bottom: 0;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 60px;
+    height: 60px;
+    background: var(--gradient-golden);
+    border: 2px solid var(--deep-blue);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.9;
+    transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    opacity: 1;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Responsive Design for Perfect HD View */
+@media (max-width: 1200px) {
+    .carousel-caption h3 {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 1rem;
+    }
+    
+    .nav-link {
+        padding: 12px 24px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .carousel-item img {
+        height: 400px;
+    }
+    
+    .carousel-caption {
+        padding: 20px;
+    }
+    
+    .carousel-caption h3 {
+        font-size: 1.3rem;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.95rem;
+    }
+    
+    .nav-link {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-item img {
+        height: 300px;
+    }
+    
+    .carousel-caption {
+        padding: 15px;
+        border-radius: 10px;
+    }
+    
+    .carousel-caption h3 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.85rem;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .nav-link {
+        padding: 8px 16px;
+        font-size: 0.8rem;
+        gap: 6px;
+    }
+    
+    .school-name h2 {
+        font-size: 1.4rem;
+    }
+    
+    .school-name span {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .carousel-item img {
+        height: 250px;
+    }
+    
+    .carousel-caption {
+        padding: 12px;
+        border-radius: 8px;
+    }
+    
+    .carousel-caption h3 {
+        font-size: 1rem;
+        margin-bottom: 8px;
+    }
+    
+    .carousel-caption p {
+        font-size: 0.8rem;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 35px;
+        height: 35px;
+    }
+    
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 15px;
+        height: 15px;
+    }
+    
+    .nav-link {
+        padding: 6px 12px;
+        font-size: 0.75rem;
+        gap: 4px;
+    }
+    
+    .school-logo {
+        height: 95px;
+        width: 95px;
+    }
+    
+    .school-name h2 {
+        font-size: 1.2rem;
+    }
+    
+    .school-name span {
+        font-size: 0.6rem;
+    }
 }
 
 /* Animations */

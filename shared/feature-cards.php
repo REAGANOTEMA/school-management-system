@@ -1,46 +1,43 @@
 <div class="container card-container"  id="feature-cards">
         <div class="row g-5 show-cards">
 
-          <div class="col-12 col-md-4">
+          <div class="col-12 col-md-6">
             <div class="card border-0 shadow p-3 h-100">
+              <div class="text-center mb-4">
+                <img src="images/diploma-in-nurses-two-ladies-standing-with-smile.jpeg" alt="Nursing Diploma Graduates" class="img-fluid rounded" style="max-height: 300px; object-fit: cover;">
+              </div>
               <div class="py-3">
-                <h3 class="fs-4 justify-content-center">
-                  <span class="text-primary icon-hover"><i class='bx bxs-book'></i></span>
-                  Features
+                <h3 class="fs-4 text-center">
+                  <span class="text-primary icon-hover"><i class='fas fa-user-nurse'></i></span>
+                  Nursing Excellence
                 </h3>
               </div>
-              <p>
-                A robust academic career is typically essential for securing financial stability, with
-                few exceptions. School provides opportunities to forge new friendships, with some
-                classmates evolving into lifelong companions.</p>
+              <p class="text-center">
+                Our comprehensive nursing diploma program prepares compassionate healthcare professionals 
+                who are dedicated to serving communities with excellence and integrity. Join us to become 
+                part of a legacy of skilled nurses making a difference in healthcare.
+              </p>
             </div>
           </div>
 
-          <div class="col-12 col-md-4">
+          <div class="col-12 col-md-6">
             <div class="card border-0 shadow p-3 h-100">
               <div class="py-3">
-                <h3 class="fs-4">
-                  <span class="text-primary icon-hover"><i class='bx bxs-star-half'></i></i></span>
-                  Achievement
+                <h3 class="fs-4 text-center">
+                  <span class="text-primary icon-hover"><i class='fas fa-graduation-cap'></i></span>
+                  Professional Development
                 </h3>
               </div>
-              <p>
-                At the school awards, I received recognition for academic excellence, peer mentorship,
-                environmental leadership, debate prowess, and musical talent.</p>
-            </div>
-          </div>
-
-          <div class="col-12 col-md-4">
-            <div class="card border-0 shadow p-3 h-100">
-              <div class="py-3">
-                <h3 class="fs-4">
-                  <span class="text-primary icon-hover"><i class='bx bxs-cuboid'></i></span>
-                  Goals
-                </h3>
+              <p class="text-center">
+                Experience hands-on training with modern medical equipment, clinical rotations in 
+                partner hospitals, and mentorship from experienced healthcare professionals. 
+                Our graduates emerge ready to excel in diverse healthcare settings.
+              </p>
+              <div class="text-center mt-4">
+                <a href="programs.php" class="btn btn-primary btn-lg">
+                  <i class="fas fa-info-circle"></i> Learn More
+                </a>
               </div>
-              <p>Creating an environment where curiosity, collaboration, and innovation thrive, nurturing
-                resilient leaders of tomorrow.</p>
-              <p> Encouraging a thirst for knowledge.</p>
             </div>
           </div>
 
@@ -50,44 +47,50 @@
           <div class="col-12 col-md-4">
             <div class="card border-0 shadow p-3 h-100">
               <div class="py-3">
-                <h3 class="fs-4 justify-content-center">
-                  <span class="text-primary icon-hover"><i class='bx bxs-bar-chart-alt-2'></i></span>
-                  Excellence
+                <h3 class="fs-4 text-center">
+                  <span class="text-primary icon-hover"><i class='fas fa-stethoscope'></i></span>
+                  Clinical Skills
                 </h3>
               </div>
               <p>
-                Excellence is the culmination of dedication, perseverance, and unwavering commitment to
-                continuous improvement, setting the standard for greatness in all endeavors.</p>
+                Master essential nursing competencies through our state-of-the-art simulation labs 
+                and supervised clinical experiences. Develop critical thinking and practical skills 
+                that employers value most.
+              </p>
             </div>
           </div>
 
           <div class="col-12 col-md-4">
             <div class="card border-0 shadow p-3 h-100">
               <div class="py-3">
-                <h3 class="fs-4">
-                  <span class="text-primary icon-hover"><i class='bx bxs-user-badge'></i></span>
-                  Empowerment
+                <h3 class="fs-4 text-center">
+                  <span class="text-primary icon-hover"><i class='fas fa-hospital'></i></span>
+                  Career Opportunities
                 </h3>
               </div>
               <p>
-                Empowerment is the key that unlocks the limitless potential within individuals, enabling
-                them to embrace their strengths and conquer challenges with confidence.</p>
+                Our nursing diploma opens doors to diverse career paths in hospitals, clinics, 
+                community health, and specialized nursing fields. Benefit from our strong industry 
+                connections and job placement assistance.
+              </p>
             </div>
           </div>
 
           <div class="col-12 col-md-4">
             <div class="card border-0 shadow p-3 h-100">
               <div class="py-3">
-                <h3 class="fs-4">
-                  <span class="text-primary icon-hover"><i class='bx bxs-extension'></i></span>
-                  Creativity
+                <h3 class="fs-4 text-center">
+                  <span class="text-primary icon-hover"><i class='fas fa-heart'></i></span>
+                  Compassionate Care
                 </h3>
               </div>
-              <p>Creativity is the vibrant force that breathes life into ideas, illuminating new paths and
-                shaping the world with boundless innovation and imagination.</p>
+              <p>
+                Learn the art of patient-centered care that combines medical expertise with 
+                human compassion. Our curriculum emphasizes empathy, communication, and cultural 
+                sensitivity in healthcare delivery.
+              </p>
             </div>
           </div>
 
         </div>
-
       </div>

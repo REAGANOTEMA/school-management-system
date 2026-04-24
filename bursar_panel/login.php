@@ -12,10 +12,20 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $username = $_POST['username'];
     $password = $_POST['password'];
     
-    // Database connection
-    $conn = new mysqli('localhost', 'root', '', 'school_management');
-    if ($conn->connect_error) {
-        die("Connection failed: " . $conn->connect_error);
+    // Database connection - try common XAMPP passwords
+    $passwords = ['', 'root', 'password', ''];
+    $conn = null;
+    
+    foreach ($passwords as $pwd) {
+        $conn = new mysqli('localhost', 'root', $pwd, 'school_management');
+        if ($conn->connect_error === null) {
+            break;
+        }
+        $conn = null;
+    }
+    
+    if ($conn === null || $conn->connect_error) {
+        die("Connection failed: Please check MySQL password. Common passwords: '', 'root', 'password'. Error: " . ($conn ? $conn->connect_error : "No valid password found"));
     }
     
     // Prepare statement to prevent SQL injection

@@ -49,7 +49,8 @@ if (isset($_SESSION['uid'])) {
   <link rel="icon" type="image/x-icon" href="images/1.png">
 </head>
 
-<body>
+<body class="deep-blue-theme">
+<?php include('shared/_navbar.php'); ?>
   <div class="container">
     <input type="checkbox" id="flip">
     <div class="cover">

@@ -18,4 +18,4 @@
   <link rel="shortcut icon" href="images/school-logo.png">
 </head>
 
-<body>
+<body class="deep-blue-theme">

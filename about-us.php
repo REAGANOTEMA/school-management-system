@@ -4,7 +4,7 @@ echo '<link rel="stylesheet" href="css/about-enhanced.css" />';
 echo '<link rel="stylesheet" href="css/premium-theme.css" />';
 ?>
 
-<body>
+<body class="deep-blue-theme">
     <main>
         <div class="big-wrapper light">
             <img src="./images/shape.png" alt="" class="shape" />
